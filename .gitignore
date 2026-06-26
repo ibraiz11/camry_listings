@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Generated on each scrape run
+listings.parquet
+listings.csv
+listings_browser.parquet
+listings_browser.csv
+run.log

@@ -1,0 +1,12 @@
+# NOTE: this project intentionally has NO venv of its own.
+# It reuses the sibling civic_listings venv, which already has everything:
+#     /Users/ibraizqazi/RustWorks/civic_listings/.venv/bin/python scrape.py
+#
+# Dependencies actually imported by scrape.py (all present in that venv):
+polars
+curl_cffi
+selectolax
+requests
+pandas
+statsmodels
+playwright-stealth
